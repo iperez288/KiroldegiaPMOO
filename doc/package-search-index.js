@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"packinfo"},{"l":"packinstalazio"},{"l":"packkiroldegi"},{"l":"packmakina"}];updateSearchResults();
